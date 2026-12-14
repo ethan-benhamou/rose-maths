@@ -1,0 +1,12 @@
+{
+  "name": "rose-objectif-20",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Objectif 20/20 : site d'entraînement de Rose (4e) sur les puissances et les racines carrées",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "data": "python3 tools/build_data.py public/js/data.js"
+  },
+  "engines": { "node": ">=18" }
+}
